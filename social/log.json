@@ -40,5 +40,54 @@
     "domain": "pragmatica",
     "class": "interiezione",
     "plan": "2026-12-07"
+  },
+  {
+    "date": "2026-12-12",
+    "slug": "irpeg",
+    "domain": "fisco",
+    "class": "sostantivo",
+    "plan": "2026-12-12"
+  },
+  {
+    "date": "2026-12-13",
+    "slug": "panel-test",
+    "domain": "olivicoltura",
+    "class": "locuzione",
+    "plan": "2026-12-12"
+  },
+  {
+    "date": "2026-12-14",
+    "slug": "cannolo",
+    "domain": "gastronomia",
+    "class": "sostantivo",
+    "plan": "2026-12-12"
+  },
+  {
+    "date": "2026-12-15",
+    "slug": "noncurante",
+    "domain": "carattere",
+    "class": "aggettivo",
+    "plan": "2026-12-12"
+  },
+  {
+    "date": "2026-12-16",
+    "slug": "brina",
+    "domain": "meteorologia",
+    "class": "sostantivo",
+    "plan": "2026-12-12"
+  },
+  {
+    "date": "2026-12-17",
+    "slug": "bastian-contrario",
+    "domain": "psicologia",
+    "class": "locuzione",
+    "plan": "2026-12-12"
+  },
+  {
+    "date": "2026-12-18",
+    "slug": "sfrontatezza",
+    "domain": "società",
+    "class": "sostantivo",
+    "plan": "2026-12-12"
   }
 ]
