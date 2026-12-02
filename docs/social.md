@@ -69,7 +69,8 @@ Full automation (no Friday approval) starts only on the user's explicit decision
 ## Bootstrap
 - Test 2026-12-02 10:30 (acredine): published on Instagram (https://www.instagram.com/p/DgcPI_LDL-E/), not reshared to Facebook.
 - First plan: Monday 2026-12-07 → Friday 2026-12-11, all five posts scheduled on 2026-12-02.
-- First regular plan: Saturday 2026-12-12 → Friday 2026-12-18, prepared Friday 2026-12-11.
+- Plan 2026-12-12 → 2026-12-18 approved and scheduled on 2026-12-02; the Friday automation starts on 2026-12-18 (plan 2026-12-19 → 2026-12-25).
+- First automated plan: Saturday 2026-12-19 → Friday 2026-12-25, prepared Friday 2026-12-18.
 
 ## Local run
 ```bash
