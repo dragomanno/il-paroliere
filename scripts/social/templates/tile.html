@@ -1,0 +1,28 @@
+<!doctype html><html lang="it"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Lora:ital,wght@1,400;1,500&display=swap" rel="stylesheet">
+<style>
+*{margin:0;box-sizing:border-box}
+body{width:1080px;height:1080px;background:#111111;color:#f7f3e8;font-family:Lora,serif;overflow:hidden;position:relative}
+.card{position:absolute;inset:54px;background:#181818;border:2px solid #2a2a2a;border-radius:28px;overflow:hidden}
+.accent{position:absolute;left:0;top:0;bottom:0;width:10px;background:#b8dc16}
+.wrap{position:absolute;inset:64px 72px 56px 92px;display:flex;flex-direction:column}
+.head{display:flex;align-items:center;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:18px;font-family:Poppins;font-weight:700;font-size:36px;letter-spacing:-.01em}
+.kick{font-family:Poppins;font-weight:500;font-size:22px;letter-spacing:.08em;text-transform:uppercase;color:#b8b3a7}
+.tags{margin-top:84px;display:flex;gap:14px;flex-wrap:wrap}
+.tag{font-family:Poppins;font-weight:500;font-size:26px;padding:6px 18px;border-radius:8px;border:2px solid #2a2a2a}
+.pos{background:#1a001a;color:#c970b0}.dom{background:#1a1a0a;color:#b8dc16}
+.lemma{margin-top:30px;font-family:Poppins;font-weight:700;font-size:150px;line-height:1.02;letter-spacing:-.03em;overflow-wrap:break-word;hyphens:auto}
+.def{margin-top:44px;font-style:italic;font-weight:500;font-size:50px;line-height:1.42;color:#b8b3a7}
+.foot{margin-top:auto;display:flex;justify-content:space-between;align-items:flex-end;border-top:2px solid #2a2a2a;padding-top:28px;font-family:Poppins}
+.url{font-weight:600;font-size:32px;color:#f7f3e8}.url b{color:#b8dc16;font-weight:600}
+.by{font-weight:500;font-size:24px;color:#b8b3a7}
+</style></head><body><div class="card"><div class="accent"></div><div class="wrap" id="wrap">
+<div class="head"><div class="brand">
+<svg width="64" height="64" viewBox="0 0 36 36" fill="none" aria-hidden="true"><circle cx="18" cy="18" r="18" fill="#1a1a1a"/><g transform="rotate(45, 18, 18)"><path d="M10.5 7.5 L25.5 7.5 C26.5 7.5 27.5 8.5 27.5 9.5 C27.5 12 26.5 16 24 20 C22 23.5 20.2 25.5 18 27.2 C15.8 25.5 14 23.5 12 20 C9.5 16 8.5 12 8.5 9.5 C8.5 8.5 9.5 7.5 10.5 7.5 Z" fill="#1f1f1f" stroke="#b8dc16" stroke-width="1.3" stroke-linejoin="round"/><path d="M13.5 22 C15 25 16.5 26.5 18 27.2 C19.5 26.5 21 25 22.5 22 Z" fill="#b8dc16"/><line x1="18" y1="10.5" x2="18" y2="26.5" stroke="#111111" stroke-width="1.5" stroke-linecap="round"/><line x1="11.5" y1="8.5" x2="24.5" y2="8.5" stroke="#b8dc16" stroke-width="0.6" stroke-linecap="round" opacity="0.6"/></g></svg>
+Il Paroliere</div><div class="kick">Una parola al giorno</div></div>
+<div class="tags" id="tags"></div>
+<div class="lemma" id="lemma"></div>
+<div class="def" id="def"></div>
+<div class="foot" id="foot"><div class="url">ilparoliere<b>.</b>online</div><div class="by">un progetto Pistakkio®</div></div>
+</div></div></body></html>

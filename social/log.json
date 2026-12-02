@@ -1,0 +1,44 @@
+[
+  {
+    "date": "2026-12-02",
+    "slug": "acredine",
+    "domain": "carattere",
+    "class": "sostantivo",
+    "plan": "test"
+  },
+  {
+    "date": "2026-12-07",
+    "slug": "statuto-medievale",
+    "domain": "storia medievale",
+    "class": "locuzione",
+    "plan": "2026-12-07"
+  },
+  {
+    "date": "2026-12-08",
+    "slug": "geoide",
+    "domain": "geodesia",
+    "class": "sostantivo",
+    "plan": "2026-12-07"
+  },
+  {
+    "date": "2026-12-09",
+    "slug": "contributi-previdenziali",
+    "domain": "previdenza",
+    "class": "locuzione",
+    "plan": "2026-12-07"
+  },
+  {
+    "date": "2026-12-10",
+    "slug": "milestone",
+    "domain": "gestione dei progetti",
+    "class": "sostantivo",
+    "plan": "2026-12-07"
+  },
+  {
+    "date": "2026-12-11",
+    "slug": "arrivederci",
+    "domain": "pragmatica",
+    "class": "interiezione",
+    "plan": "2026-12-07"
+  }
+]
