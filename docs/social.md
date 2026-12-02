@@ -8,10 +8,9 @@
 | Channel | Tool | Notes |
 |---|---|---|
 | Instagram professional "Fabrizio Gabrielli" | Radaar (`INSTAGRAM_COM_PROFESSIONAL`, key `565b4fcb55ffd936729d0a9f191358bc`) | "link in bio" → https://ilparoliere.online |
-| Facebook personal profile | Instagram native auto-share (Meta Accounts Center → Sharing across profiles) | enabled by the user; no third-party publishing (Meta does not allow it) |
+| Facebook personal profile | none (manual, by the user) | Meta does not allow third-party publishing to personal profiles. Test 2026-12-02: with Instagram auto-share to Facebook enabled, the post published through Radaar was **not** reshared. Decision: Instagram only; any Facebook reshare is manual. No workarounds. |
 
-No Pistakkio® brand channels (pages, LinkedIn, GBP, Telegram). If the first test shows that
-posts published through Radaar are not reshared to Facebook, report it and stop: no workarounds.
+No Pistakkio® brand channels (pages, LinkedIn, GBP, Telegram).
 
 ## Files
 - `social/config.json`: site, asset token, time, hashtags, limits, Radaar workspace and channel.
@@ -60,13 +59,18 @@ No URLs with UTM parameters, no short links. Max 2200 characters (Instagram limi
    4. `publishing_scheduler_post_schedule`
    5. `publishing_scheduler_post_get`: `wr_process_status` = `SCHEDULED`, channel `WAITING`.
 
-   Then record each `radaar_post_key` in the plan through a small PR.
+   `scripts/social/radaar.py` runs steps 1–5 for every day without a key and writes
+   `radaar_post_key` and `publish_at` back into the plan:
+   `pplx credentials run <radaar-handle> -- python3 scripts/social/radaar.py social/plans/<start>.json`
+   (check one post: `... radaar.py --get <post_key>`). Then record the keys through a small PR.
 
 Full automation (no Friday approval) starts only on the user's explicit decision.
 
 ## Bootstrap
-- First plan: Monday 2026-12-07 → Friday 2026-12-11. Only Monday is scheduled first; after the 11:00 publication the agent checks Instagram and the Facebook reshare, then schedules Tuesday–Friday.
-- First regular plan: Saturday 2026-12-12 → Friday 2026-12-18, prepared Friday 2026-12-11.
+- Test 2026-12-02 10:30 (acredine): published on Instagram (https://www.instagram.com/p/DgcPI_LDL-E/), not reshared to Facebook.
+- First plan: Monday 2026-12-07 → Friday 2026-12-11, all five posts scheduled on 2026-12-02.
+- Plan 2026-12-12 → 2026-12-18 approved and scheduled on 2026-12-02; the Friday automation starts on 2026-12-18 (plan 2026-12-19 → 2026-12-25).
+- First automated plan: Saturday 2026-12-19 → Friday 2026-12-25, prepared Friday 2026-12-18.
 
 ## Local run
 ```bash
