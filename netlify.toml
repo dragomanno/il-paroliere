@@ -15,3 +15,11 @@
 # Branch-deploy context: skip seed
 [context.branch-deploy]
   command = "npm run build"
+
+# Social tiles (/social/): public URLs for Radaar, kept out of search indexes.
+# The folder name is a random token and is not listed in sitemap or robots.txt.
+[[headers]]
+  for = "/social/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, noimageindex"
+    Cache-Control = "public, max-age=86400"

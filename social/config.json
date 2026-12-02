@@ -1,0 +1,18 @@
+{
+  "site": "https://ilparoliere.online",
+  "lemma_path": "/parola/{slug}",
+  "assets_token": "eda661e7c27766c2149749871357b9c1",
+  "timezone": "Europe/Rome",
+  "daily_time": "11:00",
+  "intro": "Una parola al giorno dal Paroliere",
+  "max_short_definition": 140,
+  "max_caption": 2200,
+  "banned_words": ["eppure"],
+  "hashtags": "#ilparoliere #ilparoliereonline #linguaitaliana #paroleitaliane #italiano #dizionario #unaparolaalgiorno",
+  "radaar": {
+    "workspace_id": 6672,
+    "channels": {
+      "INSTAGRAM_COM_PROFESSIONAL": "565b4fcb55ffd936729d0a9f191358bc"
+    }
+  }
+}
